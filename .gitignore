@@ -12,3 +12,10 @@ coverage/
 *.tsbuildinfo
 build.txt
 lint.txt
+# Ignore all environment configuration templates
+**/.env.example
+
+# Ignore environment variables and secrets
+.env
+.env.*
+**/.env.example
