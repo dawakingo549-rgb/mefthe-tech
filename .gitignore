@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.vercel/
+dist/
+coverage/
+.data/
+*.zip
+*.tsbuildinfo
+build.txt
+lint.txt

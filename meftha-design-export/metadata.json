@@ -1,0 +1,6 @@
+{
+  "name": "Forma Studio",
+  "description": "Interactive UI/UX design, vector layout, and clickable prototyping workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
